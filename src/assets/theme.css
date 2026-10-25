@@ -1,0 +1,38 @@
+/* DERESUME dashboard theme variables.
+   Light values match the original hardcoded palette exactly, so the
+   default look is unchanged. Dark values are applied when
+   <html data-theme="dark"> is set (see src/theme.js). */
+
+:root {
+  --db-bg: #F4F6E8;
+  --db-paper: #FAFAF8;
+  --db-panel: #ffffff;
+  --db-panel-alt: #F2F0EA;
+  --db-border: #E4E2DC;
+  --db-border-soft: #EDEBE4;
+  --db-text: #1A1D23;
+  --db-text-dim: #4A4740;
+  --db-muted: #9C9890;
+  --db-muted-2: #6B7280;
+  --db-hover: #F2F0EA;
+  --db-input-bg: #ffffff;
+  --db-scrollbar: #D8D5CD;
+  --db-shadow: rgba(26, 29, 35, 0.12);
+}
+
+html[data-theme="dark"] {
+  --db-bg: #14161B;
+  --db-paper: #1B1E24;
+  --db-panel: #1E2128;
+  --db-panel-alt: #262A33;
+  --db-border: #2E323C;
+  --db-border-soft: #2A2E37;
+  --db-text: #ECEBE7;
+  --db-text-dim: #D3D0C8;
+  --db-muted: #8E9099;
+  --db-muted-2: #9AA0AC;
+  --db-hover: #262A33;
+  --db-input-bg: #22252C;
+  --db-scrollbar: #3A3E48;
+  --db-shadow: rgba(0, 0, 0, 0.45);
+}

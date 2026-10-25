@@ -1,0 +1,70 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: gainsboro;
+  color:  #1f2937;
+  padding: 20px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-menu li {
+  margin: 15px 0;
+}
+
+.sidebar-menu a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar-menu a.active {
+  color: #3b82f6;
+}
+
+.content {
+  flex: 1;
+  padding: 30px;
+}
+
+.head{
+    width: 100%;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    background: #2563eb;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.brand h4 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.brand small {
+    color: #6b7280;
+    font-size: 13px;
+}
